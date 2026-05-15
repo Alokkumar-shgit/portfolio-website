@@ -1,0 +1,24 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "This is my personal portfolio website built using HTML5, CSS, and JavaScript to showcase my coding skills, projects, and professional background as an aspiring software developer.",
+  "main": "script.js",
+  "scripts": {
+    "dev": "npx http-server -p 3000",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alokkumar-shgit/portfolio-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Alokkumar-shgit/portfolio-website/issues"
+  },
+  "homepage": "https://github.com/Alokkumar-shgit/portfolio-website#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
